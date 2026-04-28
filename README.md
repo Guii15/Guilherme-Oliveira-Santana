@@ -38,7 +38,7 @@
       <img src="https://img.shields.io/badge/Python-0C447C?style=flat&logo=python&logoColor=white" />
     </td>
     <td width="50%">
-      <h3>📦 <a href="https://github.com/Guii15/Cat%C3%A1logo-Inverno">Catálogo-Inverno</a></h3>
+      <h3>📦 <a href="https://github.com/Guii15/Cat%C3%A1logo-Inverno">Catálogo-Winthor</a></h3>
       <p>Catálogo de produtos interativo com interface web e integração com dados do ERP.</p>
       <img src="https://img.shields.io/badge/JavaScript-633806?style=flat&logo=javascript&logoColor=white" />
     </td>
