@@ -1,59 +1,70 @@
-# Olá, eu sou o Guilherme Santana 👋
+<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="120" />
 
-**Assistente de TI · Formado em ADS · Desenvolvedor Full Stack em formação**
+# 👋 Olá! Eu sou o Guilherme Santana
 
-📍 Varginha, Minas Gerais — Brasil
+```bash
+> Assistente de TI | ADS | Dev Full Stack em formação_
+```
+
+- 🏠 Varginha, Minas Gerais — Brasil
+- 💻 Transformando processos manuais em automações eficientes
+- 🚀 Sempre aprendendo, sempre construindo
+- 🔗 Conecte-se comigo abaixo!
 
 ---
 
-Formado em **Análise e Desenvolvimento de Sistemas**, atuo como Assistente de TI unindo conhecimentos de **infraestrutura** à paixão pelo **desenvolvimento Full Stack**.
-Gosto de transformar processos manuais em automações eficientes — do scraping de catálogos a sistemas web completos.
-
----
-
-## 🛠 Tecnologias
+## 🛠 Tecnologias que uso
 
 ![Python](https://img.shields.io/badge/Python-0C447C?style=flat&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-633806?style=flat&logo=javascript&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-085041?style=flat&logo=flask&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML%2FCSS-4A1B0C?style=flat&logo=html5&logoColor=white)
+![HTML/CSS](https://img.shields.io/badge/HTML%2FCSS-4A1B0C?style=flat&logo=html5&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL%20%2F%20SQLite-26215C?style=flat&logo=sqlite&logoColor=white)
 ![Oracle](https://img.shields.io/badge/Oracle%20DB-501313?style=flat&logo=oracle&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-2C2C2A?style=flat&logo=git&logoColor=white)
 ![Automação](https://img.shields.io/badge/Automa%C3%A7%C3%A3o%20Web-173404?style=flat&logo=selenium&logoColor=white)
-![TI](https://img.shields.io/badge/Infraestrutura%20de%20TI-1a1a2e?style=flat&logo=windows&logoColor=white)
+![Web Scraping](https://img.shields.io/badge/Web%20Scraping-173404?style=flat&logo=python&logoColor=white)
+![TI](https://img.shields.io/badge/Infraestrutura%20TI-1a1a2e?style=flat&logo=windows&logoColor=white)
 
 ---
 
 ## 🚀 Projetos em Destaque
 
-### 🐍 [Fotos-Python](https://github.com/Guii15/Fotos-Python)
-Pipeline de automação para gestão de fotos de produtos — extração via API, cruzamento de dados e separação de arquivos.
-`Python`
+<table>
+  <tr>
+    <td width="50%">
+      <h3>🐍 <a href="https://github.com/Guii15/Fotos-Python">Fotos-Python</a></h3>
+      <p>Pipeline de automação para gestão de fotos de produtos — extração via API, cruzamento de dados e separação de arquivos.</p>
+      <img src="https://img.shields.io/badge/Python-0C447C?style=flat&logo=python&logoColor=white" />
+    </td>
+    <td width="50%">
+      <h3>📦 <a href="https://github.com/Guii15/Cat%C3%A1logo-Inverno">Catálogo-Inverno</a></h3>
+      <p>Catálogo de produtos interativo com interface web e integração com dados do ERP.</p>
+      <img src="https://img.shields.io/badge/JavaScript-633806?style=flat&logo=javascript&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>🚛 <a href="https://github.com/Guii15/Rastreamento-de-cargas-Binario">Rastreamento-de-cargas</a></h3>
+      <p>Sistema web de rastreamento de cargas desenvolvido para uso interno da empresa.</p>
+      <img src="https://img.shields.io/badge/HTML-4A1B0C?style=flat&logo=html5&logoColor=white" />
+    </td>
+    <td width="50%">
+      <h3>🎰 <a href="https://github.com/Guii15/Jogo-Roleta">Jogo-Roleta</a></h3>
+      <p>Jogo de roleta interativo para aprendizado de lógica e animações com JavaScript.</p>
+      <img src="https://img.shields.io/badge/JavaScript-633806?style=flat&logo=javascript&logoColor=white" />
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 📦 [Catálogo-Inverno](https://github.com/Guii15/Catálogo-Inverno)
-Catálogo de produtos interativo com interface web e integração com dados do ERP.
-`JavaScript`
+## 📊 GitHub Stats
 
----
-
-### 🚛 [Rastreamento-de-cargas-Binario](https://github.com/Guii15/Rastreamento-de-cargas-Binario)
-Sistema web de rastreamento de cargas desenvolvido para uso interno da empresa.
-`HTML`
-
----
-
-### 🎰 [Jogo-Roleta](https://github.com/Guii15/Jogo-Roleta)
-Jogo de roleta interativo desenvolvido para aprendizado de lógica e animações com JavaScript.
-`JavaScript`
-
----
-
-### 📋 [Requisicao-compras](https://github.com/Guii15/Requisicao-compras)
-Planilha estruturada para controle e gestão de requisições de compras.
-`Excel`
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Guii15&show_icons=true&theme=dark&hide_border=true&count_private=true" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Guii15&layout=compact&theme=dark&hide_border=true" height="150" />
+</p>
 
 ---
 
@@ -63,13 +74,3 @@ Planilha estruturada para controle e gestão de requisições de compras.
 [![Instagram](https://img.shields.io/badge/Instagram-E1306C?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/_guii8_/)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=flat&logo=whatsapp&logoColor=white)](https://wa.me/5535984196970)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:guiiholi513@gmail.com)
-
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Guii15&show_icons=true&theme=dark&hide_border=true&count_private=true" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Guii15&layout=compact&theme=dark&hide_border=true" alt="Linguagens mais usadas" />
-</p>
